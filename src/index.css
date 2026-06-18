@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+.theme-light body {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.theme-light .bg-gradient-to-br {
+  background-image: none !important;
+  background-color: #f8fafc !important;
+}
+
+.theme-light .bg-slate-950,
+.theme-light .bg-\[\#020617\] {
+  background-color: #f8fafc !important;
+}
+
+.theme-light .bg-slate-900,
+.theme-light .bg-\[\#0B1220\] {
+  background-color: #ffffff !important;
+}
+
+.theme-light .bg-slate-800,
+.theme-light .bg-zinc-800,
+.theme-light .bg-blue-950,
+.theme-light .bg-slate-950\/60,
+.theme-light .bg-slate-950\/70 {
+  background-color: #e2e8f0 !important;
+}
+
+.theme-light .text-white {
+  color: #0f172a !important;
+}
+
+.theme-light .text-slate-200,
+.theme-light .text-slate-300 {
+  color: #1e293b !important;
+}
+
+.theme-light .text-slate-400,
+.theme-light .text-slate-500 {
+  color: #475569 !important;
+}
+
+.theme-light .text-slate-600 {
+  color: #64748b !important;
+}
+
+.theme-light .border-slate-800,
+.theme-light .border-slate-700 {
+  border-color: #cbd5e1 !important;
+}
+
+.theme-light input,
+.theme-light textarea,
+.theme-light select {
+  color: #0f172a;
+}
+
+[data-accent="green"] .bg-blue-600,
+[data-accent="green"] .hover\:bg-blue-700:hover {
+  background-color: #16a34a !important;
+}
+
+[data-accent="green"] .text-blue-300,
+[data-accent="green"] .text-blue-400 {
+  color: #4ade80 !important;
+}
+
+[data-accent="green"] .border-blue-500,
+[data-accent="green"] .focus\:border-blue-500:focus {
+  border-color: #22c55e !important;
+}
+
+[data-accent="purple"] .bg-blue-600,
+[data-accent="purple"] .hover\:bg-blue-700:hover {
+  background-color: #9333ea !important;
+}
+
+[data-accent="purple"] .text-blue-300,
+[data-accent="purple"] .text-blue-400 {
+  color: #c084fc !important;
+}
+
+[data-accent="purple"] .border-blue-500,
+[data-accent="purple"] .focus\:border-blue-500:focus {
+  border-color: #a855f7 !important;
+}
+
+[data-accent="red"] .bg-blue-600,
+[data-accent="red"] .hover\:bg-blue-700:hover {
+  background-color: #dc2626 !important;
+}
+
+[data-accent="red"] .text-blue-300,
+[data-accent="red"] .text-blue-400 {
+  color: #f87171 !important;
+}
+
+[data-accent="red"] .border-blue-500,
+[data-accent="red"] .focus\:border-blue-500:focus {
+  border-color: #ef4444 !important;
+}
+
+.app-compact .p-10 {
+  padding: 1.5rem !important;
+}
+
+.app-compact .p-8,
+.app-compact .p-6 {
+  padding: 1rem !important;
+}
+
+.app-compact .py-4 {
+  padding-top: 0.75rem !important;
+  padding-bottom: 0.75rem !important;
+}
